@@ -215,3 +215,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Exported data (may contain internal IPs, firewall rules, VPN users)
+/exports
